@@ -3,5 +3,9 @@
 **/.env
 **/.env.*
 
-# Dependencies
+# Node modules
 **/node_modules/
+
+# Build files
+**/dist/
+**/build/
