@@ -1,11 +1,19 @@
 import express from "express";
 import dotenv from "dotenv";
 import connectDB from "./config/db.js";
-dotenv.config();
+import cookieParser from "cookie-parser";
 
+dotenv.config();
+import cors from "cors";
 const port = process.env.PORT;
 
 const app = express()
+app.use(cors({
+  origin: process.env.FRONTEND_URL,
+  credentials: true
+}))
+app.use(cookieParser());
+app.use("/auth",proxy(process.env.AUTH_SERVICE))
 
 app.get('/', (req, res) => {
   res.json({ message: 'Hello from auth' })
