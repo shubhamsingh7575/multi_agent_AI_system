@@ -36,9 +36,6 @@ export const login = async (req, res) => {
             planExpiresAt: user.planExpiresAt
         }), "EX", 7 * 24 * 60 * 60)
 
-
-
-
         res.cookie("session", sessionId, {
             httpOnly: true,
             secure: false,
