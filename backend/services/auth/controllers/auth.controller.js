@@ -92,7 +92,7 @@ export const updateUserPayment = async (req, res) => {
         return res.status(200).json({ success: true })
 
     } catch (error) {
-        return res.status(500).json({ message: `update user payment error ${error}` })
+        return res.status(500).json({ message: `Update user payment error ${error}` })
     }
 }
 
