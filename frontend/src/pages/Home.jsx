@@ -5,9 +5,9 @@ import api from '../../utils/axios'
 import { FcGoogle } from "react-icons/fc";
 import { useDispatch, useSelector } from 'react-redux';
 import { setUserdata } from '../redux/userSlice';
-import SideBar from '../components/SideBar';
-import ChatArea from '../components/ChatArea';
-import Artifact from '../components/Artifact';
+// import SideBar from '../components/SideBar';
+// import ChatArea from '../components/ChatArea';
+// import Artifact from '../components/Artifact';
 
 function Home() {
     const {userData}=useSelector(state=>state.user)
