@@ -14,7 +14,7 @@ function Home() {
     const dispatch=useDispatch()
     const handleLogin = async (token) => {
         try {
-            const { data } = await api.post("/api/auth/login", { token })
+            const { data } = await api.post("/auth/login", { token })
             dispatch(setUserdata(data))
         } catch (error) {
             console.log(error)
@@ -32,9 +32,9 @@ function Home() {
     return (
         <div className='h-screen flex bg-[#0d0f14] text-white overflow-hidden'>
 
-<SideBar/>
+{/* <SideBar/>
 <ChatArea/>
-<Artifact/>
+<Artifact/> */}
 
 
 
