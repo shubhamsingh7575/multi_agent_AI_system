@@ -5,6 +5,7 @@ import cookieParser from "cookie-parser";
 // import authRoutes from "./routes/auth.route.js";
 dotenv.config();
 import cors from "cors";
+import router from "./routes/chat.routes.js";
 const port = process.env.PORT;
 
 const app = express()
@@ -17,7 +18,7 @@ app.use(cookieParser());
 // app.use("/auth",proxy(process.env.AUTH_SERVICE))
 // app.get("/api/me",protect,getCurrentUser)
 
-// app.use("/", authRoutes);
+app.use("/", router);
 app.get('/', (req, res) => {
   res.json({ message: 'Hello from chat' })
 })
