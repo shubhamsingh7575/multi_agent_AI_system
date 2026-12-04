@@ -86,9 +86,7 @@ Answer the user using only the above search results.
          return {
             ...state,
             aiResponse:error?.data?.message || "failed to generate chat"
-        }
-        
-    
+        }         
     }
    
 }
