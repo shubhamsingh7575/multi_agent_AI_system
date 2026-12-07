@@ -171,10 +171,6 @@ function MessageBubble({ role, content, images }) {
             )
           }
 
-
-
-
-
           }}
         >
           {content}
